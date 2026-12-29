@@ -81,3 +81,8 @@ As we used the malloc and free functions in our code, we checked for memory leak
 ## Authors
 
 C#24 : [Mael EZANIC](https://github.com/Mezanic) | [Clément CALLEJON](https://github.com/ClaymeCall) | [Christopher SAYAD](https://github.com/Chrissayad31)
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
+
